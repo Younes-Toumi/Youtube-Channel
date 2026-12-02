@@ -1,8 +1,10 @@
-# mini-agent, Part 1: a local LLM from Python
+# mini-agent, A local Engineering Agent from Python and Ollama
 
-Code for Part 1 of the Younes Lab series on building a small engineering agent from scratch. This part runs a language model locally with Ollama and talks to it from Python. Tool calling and the agent loop follow in Part 2.
+Code for Part 1 and 2 of the Younes Lab series on building a small engineering agent from scratch. This part runs a language model locally with Ollama and talks to it from Python.
 
-🎥 Video: https://youtu.be/nn2BSO19iOk
+🎥 Video Part 1: [link](https://youtu.be/nn2BSO19iOk)
+
+🎥 Video Part 2: [link](https://youtu.be/D-xk3d0v7bk)
 
 ## What you'll learn
 
@@ -35,7 +37,3 @@ If the model name differs on your machine, check `ollama list` and update `MODEL
 ## Notes
 
 `qwen3:8b` supports switching reasoning off with `think=False`. Thinking-only variants such as the current `qwen3:4b` tag ignore it, and their reasoning ends up in the answer text, so use `qwen3:8b` or an `-instruct` variant.
-
-## Next
-
-Part 2 gives the model tools (a projectile solver with air drag), wraps everything in an agent loop, and adds plotting.
